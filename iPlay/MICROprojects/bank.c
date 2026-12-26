@@ -8,6 +8,9 @@ float withdraw(float balance);
 int main() {
     
     //ATM PROGRAM
+    // improve the interface
+    // main menu and the interface within each choice 
+    // shady money londering algo 
 
     int choice = 0;
     float balance = 0.0f;
@@ -79,7 +82,7 @@ float deposit() {
 
         printf("Successfully deposited $%.2f to your bank account\n", amount);
         return amount;
-        
+
     }
 }
 float withdraw(float balance) {

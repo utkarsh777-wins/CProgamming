@@ -21,13 +21,16 @@ int main() {
 
     while(isRunning) {
 
-        // updating the time with the current timm 
+        // updating the time with the current time
+        // will return raw number of seconds since epoch
         time(&rawtime);
 
         // prints the amount of seconds that have passed since our reference point(epoch)
         // printf("%ld\n", rawtime);
 
         // using time struct from time.h
+        // converts this raw number of seconds into a struct tm structure
+        // adjusting it to my localtime 
         // will return a pointer to a time struct that contains 
         // those fields of hours minutes and seconds
         pTime = localtime(&rawtime);
@@ -49,6 +52,8 @@ int main() {
         
     }
 
+    // go thorugh how exactly are the values returned and converted
 
     return 0;
+
 }

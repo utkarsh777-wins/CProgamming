@@ -105,7 +105,7 @@ Frees the memory at the end.
     scanf("%d", &number);
 
     // reserving the space from the heap using calloc 
-    int* arr = calloc(number, sizeof(int));\
+    int* arr = calloc(number, sizeof(int));
 
     // printf("%d", *(arr+1));  //testing manually
 
